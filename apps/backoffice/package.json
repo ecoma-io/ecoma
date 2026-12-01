@@ -10,13 +10,13 @@
     "@ecoma-io/staff-access-contracts": "workspace:*",
     "@ecoma-io/ui-app-shell": "workspace:*",
     "@ecoma-io/ui-ecoma-logo": "workspace:*",
-    "jose": "6.2.18"
+    "jose": "6.2.19"
   },
   "devDependencies": {
     "@nuxtjs/i18n": "10.7.0",
     "@testcontainers/postgresql": "12.2.2",
     "@types/pg": "^8.23.1",
-    "@vite-pwa/nuxt": "2.0.4",
+    "@vite-pwa/nuxt": "2.0.5",
     "pg": "^8.23.1",
     "testcontainers": "12.2.2"
   },

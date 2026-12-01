@@ -8,7 +8,7 @@
     "prepare": "pnpm dx repo-prepare"
   },
   "dependencies": {
-    "postgres": "3.4.9"
+    "postgres": "3.4.10"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261127.1",
@@ -69,7 +69,7 @@
     "vue": "^3.5.13",
     "vue-router": "^5.4.0",
     "vue-tsc": "^3.3.14",
-    "wrangler": "4.169.0"
+    "wrangler": "4.169.1"
   },
   "packageManager": "pnpm@12.23.0",
   "//": [
