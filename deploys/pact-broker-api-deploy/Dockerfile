@@ -13,7 +13,7 @@
 # build đi vào image); pact-broker-api là image môi trường chạy (repo sống ngoài
 # image qua mount). Version pnpm/corepack theo `packageManager` của repo.
 
-ARG NODE_IMAGE=node:24-bookworm-slim@sha256:a5f4366e834695d5f363b920c104953a535d3a9864d1bdf74566a0ebe01daee5
+ARG NODE_IMAGE=node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
 FROM ${NODE_IMAGE}
 
 # PF2: workerd đòi CA hệ thống; thiếu là lỗi khởi động tường minh.
