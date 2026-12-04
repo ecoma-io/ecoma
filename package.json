@@ -11,7 +11,7 @@
     "postgres": "3.4.10"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261127.1",
+    "@cloudflare/workers-types": "5.20261202.1",
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
     "@commitlint/config-nx-scopes": "^21.2.3",
@@ -21,7 +21,7 @@
     "@nuxt/fonts": "^1.2.0",
     "@nuxt/kit": "^4.0.0",
     "@nuxt/schema": "^4.0.0",
-    "@nuxtjs/i18n": "10.7.0",
+    "@nuxtjs/i18n": "10.8.0",
     "@nx/devkit": "24.1.0",
     "@nx/esbuild": "24.1.0",
     "@nx/js": "24.1.0",
@@ -37,7 +37,7 @@
     "@pulumi/command": "^1.2.1",
     "@pulumi/docker": "^5.2.0",
     "@pulumi/docker-build": "0.0.23",
-    "@pulumi/pulumi": "3.278.0",
+    "@pulumi/pulumi": "3.279.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^24.19.1",
     "@vitejs/plugin-vue": "^6.0.1",
@@ -55,9 +55,9 @@
     "lefthook": "^2.1.16",
     "nuxt": "^4.0.0",
     "nx": "24.1.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.87.0",
-    "pulumi": "3.278.0",
+    "pulumi": "3.279.0",
     "reka-ui": "^2.11.0",
     "tailwindcss": "^4.3.3",
     "tslib": "^2.3.0",
@@ -69,9 +69,9 @@
     "vue": "^3.5.13",
     "vue-router": "^5.4.0",
     "vue-tsc": "^3.3.14",
-    "wrangler": "4.169.1"
+    "wrangler": "4.171.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "//": [
     "Giữ postgres ở root: integration test của apps/auth import trực tiếp mà",
     "không tự khai — xoá sẽ gãy test-integration apps/auth (fix đúng chỗ ngoài",
