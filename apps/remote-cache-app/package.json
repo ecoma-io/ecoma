@@ -9,7 +9,7 @@
     "jose": "6.2.19"
   },
   "devDependencies": {
-    "@nuxtjs/i18n": "10.7.0",
+    "@nuxtjs/i18n": "10.8.0",
     "@types/pg": "^8.23.1",
     "pg": "^8.23.1"
   },
